@@ -75,7 +75,7 @@
         <itemPath>../../VLCBlib_PIC/timedResponse.c</itemPath>
         <itemPath>../../VLCBlib_PIC/vlcb.c</itemPath>
         <itemPath>../../VLCBlib_PIC/event_producer_simple.c</itemPath>
-        <itemPath>../../VLCBlib_PIC/asyncEEPROM_buffer.c</itemPath>
+        <itemPath>C:/Users/ianwh/github/VLCBlib_PIC/asyncEEPROM_buffer.c</itemPath>
       </logicalFolder>
     </logicalFolder>
   </logicalFolder>
